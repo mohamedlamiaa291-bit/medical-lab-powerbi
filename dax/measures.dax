@@ -1,0 +1,26 @@
+-- All measures live in the _Measures table.
+
+Total Orders = COUNTROWS('Orders')
+
+Net Revenue = SUM('Orders'[Net_Revenue_EGP])
+
+Total Discounts = SUM('Orders'[Discount_Amount_EGP])
+
+Discount Rate % = DIVIDE([Total Discounts], SUM('Orders'[Gross_Amount_EGP]), 0)
+
+Unique Patients = DISTINCTCOUNT('Orders'[Patient_ID])
+
+Delay Rate % = DIVIDE(SUM('Orders'[Is_Delayed]), [Total Orders], 0)
+
+Home Visit Delay % = CALCULATE([Delay Rate %], 'Orders'[Service_Type] = "Home Visit")
+
+Walk-in Delay % = CALCULATE([Delay Rate %], 'Orders'[Service_Type] = "Walk-in")
+
+Avg Rating (Delayed) = CALCULATE(AVERAGE('Orders'[Patient_Rating]), 'Orders'[Delay_Status] = "Delayed")
+
+Avg Rating (On Time) = CALCULATE(AVERAGE('Orders'[Patient_Rating]), 'Orders'[Delay_Status] = "On Time")
+
+Rating Insight =
+"Delayed orders are rated " & FORMAT([Avg Rating (Delayed)], "0.00") &
+" vs " & FORMAT([Avg Rating (On Time)], "0.00") &
+" for on-time orders"

@@ -1,0 +1,51 @@
+Order_ID,Order_Date,Patient_ID,Branch,Service_Type,Test_Category,Gross_Amount_EGP,Discount_Pct,Discount_Amount_EGP,Net_Revenue_EGP,Expected_TAT_Hours,Actual_TAT_Hours,Is_Delayed,Delay_Status,Patient_Rating
+ORD-00001,2026-11-27,PT-0022,Ismailia - Main Branch,Walk-in,CBC & Hematology,133,0,0.0,133.0,6,5,0,On Time,4.7
+ORD-00002,2026-05-09,PT-0678,Ismailia - El Sheikh Zayed Branch,Walk-in,Comprehensive Checkup,626,15,93.9,532.1,24,23,0,On Time,5.0
+ORD-00003,2026-11-06,PT-0611,Ismailia - Main Branch,Walk-in,Biochemistry & Liver/Kidney,277,15,41.55,235.45,6,5,0,On Time,4.4
+ORD-00004,2026-03-30,PT-1232,Ismailia - El Sheikh Zayed Branch,Home Visit,Vitamins & Minerals,489,0,0.0,489.0,24,39,1,Delayed,2.8
+ORD-00005,2026-08-01,PT-0008,Suez Branch,Walk-in,Comprehensive Checkup,649,0,0.0,649.0,24,29,1,Delayed,2.7
+ORD-00006,2026-05-23,PT-0702,Ismailia - El Sheikh Zayed Branch,Walk-in,Vitamins & Minerals,419,0,0.0,419.0,24,24,0,On Time,4.5
+ORD-00007,2026-03-06,PT-0529,Ismailia - Main Branch,Walk-in,CBC & Hematology,144,15,21.6,122.4,6,5,0,On Time,4.5
+ORD-00008,2026-03-17,PT-0602,Port Said Branch,Walk-in,Diabetes Panel (HbA1c),252,15,37.8,214.2,6,5,0,On Time,4.5
+ORD-00009,2026-07-18,PT-0657,Suez Branch,Home Visit,CBC & Hematology,235,10,23.5,211.5,6,14,1,Delayed,2.5
+ORD-00010,2026-05-23,PT-0166,Suez Branch,Walk-in,CBC & Hematology,148,15,22.2,125.8,6,14,1,Delayed,3.9
+ORD-00011,2026-11-12,PT-0849,Ismailia - El Sheikh Zayed Branch,Walk-in,CBC & Hematology,168,10,16.8,151.2,6,4,0,On Time,4.7
+ORD-00012,2026-04-03,PT-0496,Ismailia - El Sheikh Zayed Branch,Walk-in,Comprehensive Checkup,633,20,126.6,506.4,24,23,0,On Time,4.9
+ORD-00013,2026-11-01,PT-0590,Ismailia - El Sheikh Zayed Branch,Walk-in,Comprehensive Checkup,651,0,0.0,651.0,24,24,0,On Time,5.0
+ORD-00014,2026-08-12,PT-0429,Ismailia - El Sheikh Zayed Branch,Walk-in,CBC & Hematology,168,0,0.0,168.0,6,4,0,On Time,4.6
+ORD-00015,2026-10-18,PT-0774,Ismailia - El Sheikh Zayed Branch,Walk-in,Hormones & Thyroid,361,0,0.0,361.0,24,32,1,Delayed,2.3
+ORD-00016,2026-04-12,PT-0163,Ismailia - El Sheikh Zayed Branch,Walk-in,Comprehensive Checkup,625,0,0.0,625.0,24,23,0,On Time,4.7
+ORD-00017,2026-09-24,PT-0366,Ismailia - El Sheikh Zayed Branch,Walk-in,Hormones & Thyroid,411,10,41.1,369.9,24,36,1,Delayed,2.7
+ORD-00018,2026-04-20,PT-1263,Ismailia - El Sheikh Zayed Branch,Walk-in,Biochemistry & Liver/Kidney,304,20,60.8,243.2,6,4,0,On Time,4.4
+ORD-00019,2026-11-26,PT-0072,Ismailia - Main Branch,Walk-in,Hormones & Thyroid,391,0,0.0,391.0,24,23,0,On Time,4.4
+ORD-00020,2026-09-22,PT-1469,Suez Branch,Walk-in,Vitamins & Minerals,415,20,83.0,332.0,24,36,1,Delayed,2.9
+ORD-00021,2026-01-03,PT-0655,Ismailia - El Sheikh Zayed Branch,Walk-in,Hormones & Thyroid,355,0,0.0,355.0,24,23,0,On Time,4.7
+ORD-00022,2026-03-26,PT-0269,Ismailia - El Sheikh Zayed Branch,Walk-in,Vitamins & Minerals,421,0,0.0,421.0,24,24,0,On Time,4.8
+ORD-00023,2026-10-09,PT-0415,Port Said Branch,Walk-in,Biochemistry & Liver/Kidney,269,10,26.9,242.1,6,5,0,On Time,5.0
+ORD-00024,2026-11-24,PT-1269,Ismailia - El Sheikh Zayed Branch,Walk-in,Biochemistry & Liver/Kidney,295,0,0.0,295.0,6,4,0,On Time,4.6
+ORD-00025,2026-10-31,PT-1016,Suez Branch,Walk-in,Biochemistry & Liver/Kidney,262,0,0.0,262.0,6,6,0,On Time,4.9
+ORD-00026,2026-04-27,PT-0675,Ismailia - El Sheikh Zayed Branch,Walk-in,CBC & Hematology,174,10,17.4,156.6,6,23,1,Delayed,3.2
+ORD-00027,2026-08-09,PT-1084,Ismailia - El Sheikh Zayed Branch,Walk-in,Hormones & Thyroid,340,20,68.0,272.0,24,36,1,Delayed,2.4
+ORD-00028,2026-06-03,PT-0006,Ismailia - Main Branch,Walk-in,CBC & Hematology,168,10,16.8,151.2,6,4,0,On Time,4.6
+ORD-00029,2026-06-02,PT-0982,Port Said Branch,Walk-in,Vitamins & Minerals,449,0,0.0,449.0,24,24,0,On Time,5.0
+ORD-00030,2026-01-12,PT-0570,Ismailia - El Sheikh Zayed Branch,Walk-in,Biochemistry & Liver/Kidney,277,0,0.0,277.0,6,6,0,On Time,4.8
+ORD-00031,2026-05-13,PT-0407,Port Said Branch,Walk-in,Vitamins & Minerals,436,25,109.0,327.0,24,23,0,On Time,4.7
+ORD-00032,2026-10-31,PT-1241,Suez Branch,Walk-in,Comprehensive Checkup,640,0,0.0,640.0,24,22,0,On Time,4.8
+ORD-00033,2026-10-20,PT-0026,Port Said Branch,Walk-in,Vitamins & Minerals,396,20,79.2,316.8,24,23,0,On Time,4.6
+ORD-00034,2026-10-27,PT-1029,Ismailia - El Sheikh Zayed Branch,Home Visit,Comprehensive Checkup,753,0,0.0,753.0,24,22,0,On Time,5.0
+ORD-00035,2026-08-16,PT-0986,Suez Branch,Walk-in,Hormones & Thyroid,365,10,36.5,328.5,24,24,0,On Time,5.0
+ORD-00036,2026-09-28,PT-0390,Port Said Branch,Walk-in,CBC & Hematology,157,10,15.7,141.3,6,6,0,On Time,4.6
+ORD-00037,2026-02-12,PT-0710,Port Said Branch,Walk-in,Comprehensive Checkup,664,0,0.0,664.0,24,37,1,Delayed,2.0
+ORD-00038,2026-11-22,PT-0571,Ismailia - Main Branch,Walk-in,Vitamins & Minerals,400,10,40.0,360.0,24,23,0,On Time,5.0
+ORD-00039,2026-10-29,PT-1472,Suez Branch,Walk-in,Vitamins & Minerals,429,0,0.0,429.0,24,24,0,On Time,4.8
+ORD-00040,2026-01-21,PT-0754,Ismailia - El Sheikh Zayed Branch,Home Visit,Diabetes Panel (HbA1c),284,10,28.4,255.6,6,14,1,Delayed,2.0
+ORD-00041,2026-04-17,PT-0146,Ismailia - Main Branch,Walk-in,Diabetes Panel (HbA1c),223,15,33.45,189.55,6,21,1,Delayed,2.5
+ORD-00042,2026-10-30,PT-1412,Ismailia - Main Branch,Walk-in,CBC & Hematology,193,0,0.0,193.0,6,8,1,Delayed,3.2
+ORD-00043,2026-04-27,PT-0785,Ismailia - Main Branch,Walk-in,Diabetes Panel (HbA1c),239,10,23.9,215.1,6,6,0,On Time,4.9
+ORD-00044,2026-05-04,PT-1273,Port Said Branch,Home Visit,CBC & Hematology,202,0,0.0,202.0,6,8,1,Delayed,2.6
+ORD-00045,2026-10-08,PT-0526,Ismailia - El Sheikh Zayed Branch,Walk-in,Biochemistry & Liver/Kidney,240,0,0.0,240.0,6,6,0,On Time,5.0
+ORD-00046,2026-10-19,PT-0013,Suez Branch,Walk-in,Hormones & Thyroid,355,10,35.5,319.5,24,24,0,On Time,4.9
+ORD-00047,2026-07-22,PT-0903,Ismailia - El Sheikh Zayed Branch,Walk-in,Biochemistry & Liver/Kidney,283,0,0.0,283.0,6,6,0,On Time,4.6
+ORD-00048,2026-02-20,PT-0384,Suez Branch,Home Visit,CBC & Hematology,207,10,20.7,186.3,6,9,1,Delayed,3.0
+ORD-00049,2026-09-28,PT-0556,Ismailia - El Sheikh Zayed Branch,Walk-in,Vitamins & Minerals,401,0,0.0,401.0,24,24,0,On Time,4.9
+ORD-00050,2026-11-20,PT-0887,Port Said Branch,Walk-in,Vitamins & Minerals,405,0,0.0,405.0,24,23,0,On Time,4.9

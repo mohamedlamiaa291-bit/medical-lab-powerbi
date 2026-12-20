@@ -1,0 +1,11 @@
+-- Calculated table: Date
+-- Built from the min/max order dates so it always covers the data exactly.
+-- Related to Orders[Order_Date] (Many-to-One, single direction).
+Date =
+ADDCOLUMNS(
+    CALENDAR(MIN(Orders[Order_Date]), MAX(Orders[Order_Date])),
+    "Year", YEAR([Date]),
+    "Month No", MONTH([Date]),
+    "Month", FORMAT([Date], "MMM")
+)
+-- Note: Date[Month] is sorted by Date[Month No] (Column tools > Sort by column).
