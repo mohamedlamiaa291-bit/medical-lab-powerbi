@@ -1,4 +1,5 @@
 # Medical Lab Performance Dashboard (Power BI)
+> **Note:** This project uses a synthetic dataset (generated with Gemini) for portfolio practice. Turnaround (TAT) hours are pre-calculated in the source data, so there is no real start/end timestamp behind them. Findings are illustrative, not insights from a real lab.
 
 An interactive Power BI dashboard for a medical laboratory network. It tracks **revenue and discounts by branch and month**, and monitors **turnaround-time (SLA) delays and their effect on patient ratings**.
 
@@ -15,7 +16,7 @@ An interactive Power BI dashboard for a medical laboratory network. It tracks **
 | Delay Rate | 34.4% |
 | Avg rating: on time vs delayed | 4.77 vs 2.90 |
 
-**Insights**
+**Insights (illustrative, from synthetic data)**
 - Home visits are delayed **67.59%** of the time vs **28.77%** for walk-ins.
 - Delayed orders are rated **2.90** on average vs **4.77** for on-time orders.
 - El Sheikh Zayed is the largest branch (316.1K EGP, 34.8% of revenue).
@@ -80,11 +81,4 @@ Auto date/time is turned off; `Date[Month]` is sorted by `Date[Month No]`.
 
 ## Data
 
-Simulated training data: 3,000 orders, 4 branches (Ismailia - El Sheikh Zayed, Ismailia - Main, Port Said, Suez), January to November 2026. No real patient information.
-
-## Tools
-
-Power BI Desktop, DAX, data modeling.
-
----
-Prepared by **Lamiaa**
+Synthetic training data generated with Gemini: 3,000 orders, 4 branches (Ismailia - El
